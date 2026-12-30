@@ -1,6 +1,6 @@
 # Maintainer: Giri Priyadarshan <github@services.giripriyadarshan.com>
 pkgname=grafr-bin
-pkgver=0.2.0
+pkgver=0.2.1
 pkgrel=1
 pkgdesc="Local-first W3C semantic codebase graph, architectural control plane, and verification oracle"
 arch=('x86_64' 'aarch64')
@@ -12,8 +12,8 @@ provides=('grafr')
 conflicts=('grafr')
 source_x86_64=("$pkgname-$pkgver-x86_64.tar.xz::https://github.com/giripriyadarshan/grafr/releases/download/v$pkgver/grafr-cli-x86_64-unknown-linux-gnu.tar.xz")
 source_aarch64=("$pkgname-$pkgver-aarch64.tar.xz::https://github.com/giripriyadarshan/grafr/releases/download/v$pkgver/grafr-cli-aarch64-unknown-linux-gnu.tar.xz")
-sha256sums_x86_64=('ad18e566c96b684f7363d76c86f42eb6f51926e288d5b7564c91afd69c76dcda')
-sha256sums_aarch64=('4c95620129cfd05100593d03c1b40551d052d8257b759277fc9e979e84ce5229')
+sha256sums_x86_64=('41bd10ce763e08cf4919da221a025f8f76d6cc68b5670d6a39f52ef1c277572f')
+sha256sums_aarch64=('b224e000cfada80f204a0ba3cc3740526f6ec724f1edb074cc58eb129678e96a')
 
 package() {
   local _bin
